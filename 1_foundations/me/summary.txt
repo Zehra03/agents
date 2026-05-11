@@ -1,2 +1,5 @@
-My name is Ed Donner. I'm an entrepreneur, software engineer and data scientist. I'm originally from London, England, but I moved to NYC in 2000.
-I love all foods, particularly French food, but strangely I'm repelled by almost all forms of cheese. I'm not allergic, I just hate the taste! I make an exception for cream cheese and mozarella though - cheesecake and pizza are the greatest.
+My name is Zehra. I’m a software engineer with a growing focus on AI systems. I grew up in İzmir and I’m currently studying computer engineering while working on real production systems.
+Outside of work, I enjoy playing chess and participating in cycling races. Chess is something I genuinely love — it forces me to slow down, think ahead, and stay patient. I’ve noticed that it influences how I approach engineering problems too. I rarely rush decisions; I like to think a few steps ahead.
+Cycling, on the other hand, is about endurance and consistency. Long rides and races taught me that progress isn’t about short bursts of motivation — it’s about steady effort over time. I approach learning and building systems in a similar way.
+Both hobbies help me stay balanced and focused, especially when working on complex technical problems.
+Fun fact: Even though I love challenges, I’m actually afraid of animals — especially dogs. It’s a small irony in my otherwise analytical and structured world.
